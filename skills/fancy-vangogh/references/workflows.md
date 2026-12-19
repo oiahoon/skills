@@ -10,6 +10,14 @@ A complex close-up around a technical object can return rendered hair/skin/hands
 
 Dry snow need not inherit water reflections or foliage dashes. New species/objects require inference from their silhouette, joints, openings and function; use [transfer grammar](visual-grammar.md). A successful content structure does not establish a style pass.
 
+### When a scene label brings unwanted props
+
+For a tightly framed view, describe what fills the crop. For example, looking down, boards continue to all four edges, one bucket enters from the left, and a shared cast shadow starts at the feet. Keep the subject and its supports explicit. If a venue name repeatedly adds a wall or shelving outside this view, omit the name from the generation prompt while retaining all requested visible cues. Recheck scale, margin below the contacts and surface variation. Keep scene context when it matters to the story.
+
+### When the pose works but the surface treatment spreads
+
+Keep the successful drawing as the layout input. Name what must survive on both sides of the problem area. For a handoff, trace each grip, the exposed span between them and any supporting hand. If the sky or water has spread into skin and props, use an ordinary-figure drawing for the replacement planes when available. Let the existing scene carry the background instead of reattaching every landscape. Check the distant marks and nearby surfaces again. A smoother counter can lose its wood character even when the face improves.
+
 ## Photo → direct complete illustration
 
 Attach the original photo as content and selected originals as drawing references. Identify individual head/hair/feature relationships, expression, clothing, meaningful occlusions and the subject-contact group. For background replacement, preserve used supports, held objects, companions and relevant foreground props; name the new setting's major forms and placements positively.

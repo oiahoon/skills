@@ -8,3 +8,9 @@ The drawing rules were developed from works credited to Alireza Karimi Moghaddam
 - **Photo redraws.** A source-derived drawing can preserve useful contacts while still looking photographic or losing character detail. Promote a guide only after inspecting its actual feature construction, occlusions and relevant contacts.
 
 Development probes showed local gains for flower edges, shelter boundaries, connector paths, cloud coverage and photo-derived character drawing. Generic faces, copied motifs, repetitive marks and missing details still occurred. The public edition uses written guidance and source links. Reference-driven matching depends on the actual pictures available to the host.
+
+## Transfer checks across overlapping regions
+
+Text-only descriptions of facial asymmetry and a dense branch structure helped a listening pose, but the tree still looked more like individually illustrated leaves. Adding a canopy image brought the short strokes closer and also echoed its layout. Divided windows kept a branch continuous while distant marks fell into regular rows.
+
+A repaired cat guide kept visible pupils across two settings but enlarged the openings. A crate edit removed local petal rims by changing the seam behind them. A separate jug scene retained black outlines even with flower references. Redrawing the plant as a group cleared those edges while increasing the flower count. A night ticket exchange kept two grips after a foreground redraw but lost wood detail. These are unseeded development observations, not human approvals.

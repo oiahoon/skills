@@ -5,7 +5,7 @@ description: Create or revise an illustration from a photo or written scene in t
 
 # Fancy-VanGogh illustrator
 
-Create a new illustration using the drawing rules distilled from the reference collection: expressive ink-cartoon subjects, connected color planes and environmental strokes that build forms. A photo with outlines, a stock animation face or a global paint-texture finish can still miss the target. Use actual inspected images with the available built-in image generator.
+Create a new illustration using the drawing rules distilled from the reference collection: expressive ink-cartoon subjects, connected color planes and environmental strokes that build forms. A photo with outlines, a stock animation face or a global paint-texture finish can still miss the target. Use the available built-in image generator. Inspect any images before attaching them.
 
 Read [drawing rules and full anchors](references/drawing-rules.md) and [character/environment construction](references/character-environment.md). Choose the relevant [workflow recipe](references/workflows.md). For an unfamiliar object read [transfer grammar](references/visual-grammar.md); for substantial sky or a visible sun/moon read [sky and light](references/sky-and-light.md). [Calibration](references/evidence.md) distinguishes original observations, human preferences and tested limits. Development galleries and generated guides are not runtime dependencies.
 
@@ -13,7 +13,7 @@ Read [drawing rules and full anchors](references/drawing-rules.md) and [characte
 
 Use the user's visual references when available. For image-led matching, inspect the relevant originals via [artwork sources](references/artwork-sources.md) or use copies supplied by the user. Attach images only when the host makes them available to the generator. A URL or an uninspected image is not an attachment.
 
-For a text or photo request without accessible style images, generate using the written drawing rules. Keep the photo as content and report that the result used text-only style guidance. If the user requests comparison to a particular inaccessible drawing, ask for the relevant image.
+If the user requests comparison to a particular inaccessible drawing, ask for the relevant image. For a general style request without accessible style images, use the text fallback below.
 
 ## Establish content, contacts and framing
 
@@ -33,7 +33,7 @@ Use moderate natural near-black contours, linked unequal silhouette/feature turn
 
 Choose eye opening, lid coverage and pupil placement together from source expression/occlusion/scale. Open focal eyes can retain unequal exposed whites; dot eyes and closed curves are legitimate when appropriate. Simplifying a visible iris or its reflections must not accidentally erase the pupil and gaze, including in an animal's colored eyes. Do not invent eye detail beneath dark lenses/masks/fringe or confuse downward gaze with closed eyes. Clear frames and lids are separate constructions; smaller full white disks do not solve missing lid coverage. For tinted glasses record frame, tint and observed visibility. See [feature, hair and contour decisions](references/character-environment.md).
 
-Protect user-liked character drawing during environment changes. E's quiet grouped hair/white-eye/face planes and I's more articulated swept hair/bent feature curves/concentrating pose are an accepted range, not a requirement to keep reducing accents. Source likeness, eye fidelity and counts are separate. For animals inspect species silhouette, joints/action, facial abstraction and grouped body/fur planes together; a correct silhouette or smaller eyes alone is insufficient. Focal-crow evidence does not establish mammal rendering.
+Protect user-liked character drawing during environment changes. Both quiet grouped hair and more articulated swept locks can work. Preserve expression and eye visibility when simplifying. Source likeness, eye fidelity and counts are separate. For animals inspect species silhouette, joints/action, facial abstraction and grouped body/fur planes together; a correct silhouette or smaller eyes alone is insufficient. Focal-crow evidence does not establish mammal rendering.
 
 ## Build each material at its own scale
 
@@ -47,9 +47,11 @@ Assign only the regional operations needed for this scene:
 
 Rich smooth rounded marks are supported. Preserve layered environmental density while judging form, direction and variation; do not clean every background into sparse symbols. The distinction follows surface and role: a foreground plant stays richly marked, a far person remains cartoon. Keep designed clothing patterns separate from material texture. For mixed smooth/transparent materials and masked or crowded faces, inspect the region-specific edges, planes and visible openings; see [conditional material/feature checks](references/character-environment.md). Shared viewpoint, contacts/overlap and bounded lighting integrate the systems without a cutout halo or a global bristle/canvas/impasto finish.
 
+When two regions meet, name which edge continues, which stops and what separates the colors. Check the intersection itself: a rimless flower may acquire a black border only where it crosses a box, or a branch may restart at the wrong height beyond a window post. See [overlaps and divided views](references/character-environment.md#overlaps-and-divided-views).
+
 ## Assign reference operations
 
-Inspect selected full originals before attachment. Choose a primary whole-drawing anchor for this scene's hardest contour/material organization, adding originals only for missing operations. Usually a character/interaction original and an environment original suffice; a suitable drawn guide may need only one environment anchor. These are options, not tool weights or a fixed attachment count. Save actual order and regional roles.
+When originals are available, inspect the selected full images before attachment. Choose a primary whole-drawing anchor for this scene's hardest contour/material organization, adding originals only for missing operations. Usually a character/interaction original and an environment original suffice; a suitable drawn guide may need only one environment anchor. These are options, not tool weights or a fixed attachment count. Save actual order and regional roles.
 
 Specify the exact region: ordinary people and a portrait depicted on a tablet/canvas can differ inside one original. Transfer its contour/plane/grouping operations, leaving donor identities, props, silhouette signatures and arrangement behind. A cypress original can supply internal crown groups without supplying a cypress skyline. Crops aid inspection; full originals supply hierarchy. Attach only role-matched images and choose a coherent sky mode.
 
@@ -57,9 +59,11 @@ Positively design replacement masses instead of relying only on exclusions. Insp
 
 > New ink-contour and opaque-color comic illustration. [Original] supplies [named regional construction]; [photo/guide] supplies [content/contact]. Subject: [individual shape/feature decisions], connected planes, moderate selective contours. Setting: [unequal near/middle/far masses], [material group directions], [sky mode]. Keep [counts/contacts/framing/view]. Transfer operations without donor story/identity. [Scene-specific exclusions], no global painted or photographic finish.
 
+**Text fallback.** If no style images can be attached, keep any content photo and say that style guidance was text-only. Replace reference names in the prompt with visible decisions. For a focal person, pair a gesture that reshapes the face with an independent description of the richest material. For example, a listening cheek presses upward under one lid while outside a dark fork disappears beneath overlapping short strokes that turn in groups. Keep age cues and a bounded shadow. Counting facial strokes or reducing a whole crown to a few fans can produce an icon. Adapt the example to the actual scene.
+
 ## Choose the lightest useful route
 
-- **Text:** one complete scene with selected originals. A focal-animal guide is a conditional option after failed appropriate construction, not a requirement.
+- **Text:** one complete scene with selected originals when available. A focal-animal guide is a conditional option after failed appropriate construction, not a requirement.
 - **Photo:** direct complete translation remains available for untested or successful sources. For a source/task repeatedly restoring portrait hair/features or controlling the setting, use a suitable drawn subject/contact group early. Establish one when needed and inspect the actual drawing and contacts against the photo; a neutral backdrop, flat shading or stage completion alone does not qualify it. A diagnosed structural redraw may use the source-derived drawing plus a role-matched original without the raw photo. Preserve suitable expression; inspect protected regions again. Generate the complete scene from a usable guide without automatically reattaching the raw photo.
 - **Revision:** define protected content/drawing, failing region and replacement operation. Inspect the entire result after the bounded edit. Reuse suitable source-derived guides when identity/action fit; existence or relative preference is not blanket approval. An edit is a new drawing, not an exact composite.
 
@@ -78,4 +82,4 @@ If `inspect_fancy_pair` is available or requested, use the [optional inspection 
 
 For strong fisheye, plan camera height/tilt, optical-center region, subject/held-object near-to-far scale and coordinated upper, upright/opening and floor/support bends. Inspect all families: a huge hand/bowed counter in a mostly straight room fails. Re-layout with unequal masses rather than a symmetric tunnel or one enlarged limb; a dark circular border is not proof. Geometry, face and every material pass separately; this is a drawing plan, not calibrated lens simulation.
 
-Retain S/T contour balance, quiet-subject/rich-environment E/G and later E/I character preferences with their [limits](references/evidence.md). A pleasing region or relative preference does not approve the whole skill. For development compare a retained baseline and test changed decisions on another scene, recording conditioning/sampling differences. Unseeded examples establish no success rate. For ordinary use show the strongest complete candidate and identify material mismatches concisely.
+Retain moderate contour weight and quiet subjects against richly grouped surroundings within the [calibration limits](references/evidence.md). A pleasing region or relative preference does not approve the whole skill. For development compare a retained baseline and test changed decisions on another scene, recording conditioning/sampling differences. Unseeded examples establish no success rate. For ordinary use show the strongest complete candidate and identify material mismatches concisely.
