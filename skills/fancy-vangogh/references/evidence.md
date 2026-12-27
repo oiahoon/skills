@@ -26,3 +26,9 @@ Four paired first draws varied one composition sentence. A darker field isolated
 ## Ink weight and surface variation
 
 Six unseeded pairs tested one extra sentence per scene. A lighter wrist could coexist with heavier eye rims. A change in leaf direction also patterned the umbrella. The two scenes without visual references drifted toward watercolor or paper grain. Four fresh first draws then checked transfer. A runner's cuff showed clear pressure changes while her leg kept an even outline. Water turned around rocks, yet their highlights repeated. Green canopy strokes followed branches but stayed evenly spaced. A shoe stall kept both workers while giving the damaged plaster a strong outline. Check the long contour, neighboring material and repeated groups separately.
+
+## Long contours and repetitive marks
+
+In six unseeded pairs, describing opposite edges separately slightly helped a raised racquet arm. A dancer's extended knee changed shape with little change in the sampled ink widths. On a hillside, specifying two directions split the grass into regular bands. A turn in the current and an opening between branches gave more useful variations, sometimes in the wrong place.
+
+Of four further first drawings, a trombonist's forearm showed a stronger contrast in line weight near the elbow than near the wrist, but the grip looked loose. A stilt walker's legs remained uniform. Separate edits softened sawtooth terrace edges and replaced paired leaf symbols without losing the figures. Repetition persisted elsewhere and a field boundary shortened. Another edit restored the missing return tube and the grip while retaining the arm contrast. A request to lighten the shin also thinned the opposite edge. These edits do not establish first-draw reliability.
