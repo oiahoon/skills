@@ -14,3 +14,7 @@ Development probes showed local gains for flower edges, shelter boundaries, conn
 Text-only descriptions of facial asymmetry and a dense branch structure helped a listening pose, but the tree still looked more like individually illustrated leaves. Adding a canopy image brought the short strokes closer and also echoed its layout. Divided windows kept a branch continuous while distant marks fell into regular rows.
 
 A repaired cat guide kept visible pupils across two settings but enlarged the openings. A crate edit removed local petal rims by changing the seam behind them. A separate jug scene retained black outlines even with flower references. Redrawing the plant as a group cleared those edges while increasing the flower count. A night ticket exchange kept two grips after a foreground redraw but lost wood detail. These are unseeded development observations, not human approvals.
+
+## First attempts and repairs
+
+In unseeded comparisons, wind linking figure and orchard made the action clearer but the face looked younger. Facing against a repeated crowd helped a small figure stand out, while the surface drifted into watercolor. A photo redraw simplified hair and sleeves but thickened the entire silhouette and lost age cues. A second photo retained its phone gesture against a lit tram window. In a theater, an interior reference improved the floor while adding a competing stage light. Compare content, character, material and whole-picture hierarchy separately. An edit cannot count as a successful first attempt.

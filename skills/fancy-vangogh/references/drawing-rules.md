@@ -10,7 +10,7 @@ These describe visible construction, not claims about the artist's software or a
 | Character | Deliberately simplified facial features, expressive brows/eyes and hands, elastic posture and selective disproportion. Skin and clothing usually have large quiet fills with bounded shadow patches. | REF-0038, REF-0027, REF-0053. Long nose, beard and hat belong to depicted identities, not a mandatory style formula. MMM-02-01 is a marked-face counterexample, not a reason to texture every face. |
 | Active environment | Smooth solid-color dashes, dots, arcs and longer streaks build crowns, water and ground over base colors. Many strokes have rounded ends and even interiors. Their alignment, overlap, gaps and local density form larger shapes. | MMM-01-07, REF-0044, REF-0053, MMM-01-04. Rounded/capsule strokes are not inherently wrong; random all-over stamping is. |
 | Built environment | Drawn object edges and simple, slightly irregular perspective; walls use bounded broad color variations, wood long perspective-following strokes. | MMM-03-07, MMM-02-01. Clear perspective is legitimate; “crooked everything” is not a rule. |
-| Color and value | Broad distinct color families establish shape; shadows often shift color in bounded patches. Local contrast makes the focal relationship legible. | REF-0038's blue/yellow, REF-0044's green/gold, MMM-03-07's dark blue/ochre. Do not force a muted warm palette on all scenes. When changing palette, transfer base/midtone/accent relationships instead of copying the literal reference hues; see the conditional palette routing in SKILL.md. |
+| Color and value | Broad distinct color families establish shape; shadows often shift color in bounded patches. Local contrast makes the focal relationship legible. | REF-0038's blue/yellow, REF-0044's green/gold, MMM-03-07's dark blue/ochre. Do not force a muted warm palette on all scenes. When changing palette, transfer base/midtone/accent relationships instead of copying the literal reference hues. |
 | Composition | Pose, overlapping forms, major environment masses and stroke flow cooperate. A close character may dominate; elsewhere a tiny cartoon person sits inside a huge active landscape. | REF-0038 versus REF-0044/MMM-01-07. A broad blank area and a fixed character-size quota are both invalid universal rules. |
 | Surface | The graphic clarity of the marks matters more than a generic claim of “brushiness.” Paint-like references may still have smooth hard-edged marks rather than bristle grain or thick impasto. | All anchors. Some original regions have tonal variation; “flat” does not mean sterile vector geometry or banning every subtle color transition. |
 
@@ -21,6 +21,19 @@ REF-0038 and REF-0027 show how exposed white shapes, partially covering lids and
 For pointed grasses and stems, distinguish plant geometry from the general mark field: MMM-05-01 mixes fine tapering wheat stems with shorter groups, while MMM-02-03 uses lance-shaped iris leaf planes. REF-0044 also uses rounded/bent field marks. Preserve this mixture and distance scaling; do not cover an entire hill with identical thick pointed blades.
 
 For interior depth, MMM-03-07 uses a large cropped foreground furniture mass, overlapping middle figures and a quieter rear wall, with diagonal floor bands linking them. Transfer those compositional operations rather than its bed/easel layout. Lens distortion alone cannot supply this hierarchy.
+
+## Read the whole image first
+
+Choose a relationship the new scene actually needs. These readings use the existing anchors.
+
+| If the moment depends on… | Compare | What to inspect in the new picture |
+|---|---|---|
+| A small figure in a large setting | MMM-01-07, REF-0052 | Squint. Does a gap, a change in value or a bend in the surrounding marks still locate the figure? Let the silhouette tell the action before adding tiny facial lines. |
+| Two people or a group | REF-0038, REF-0012 | Follow the gesture across overlapping shapes. Let one turn or gaze carry the emphasis when the rest repeat. Avoid multiplying the same face, highlight or shoulder. |
+| An interior in low light | MMM-03-07 | Follow the dark mass across furniture, wall and shadow. Check whether the lighter shapes pick out the intended action or decorate every object equally. |
+| Motion across a surface | REF-0053, MMM-02-08 | Trace a direction through the pose and a second form. A hand, support, slope or wake can lead or oppose it. Keep each surface's own stroke lengths and edges. |
+
+A useful comparison leaves the depicted objects behind. A crowd and a row of seats can both use repetition, yet they need different silhouettes. If the composition reads but the lines turn into uniform borders or the colors acquire paper grain, keep the placement and repair the drawing separately.
 
 ## Reference selection
 

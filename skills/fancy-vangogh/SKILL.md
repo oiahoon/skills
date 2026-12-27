@@ -5,81 +5,46 @@ description: Create or revise an illustration from a photo or written scene in t
 
 # Fancy-VanGogh illustrator
 
-Create a new illustration using the drawing rules distilled from the reference collection: expressive ink-cartoon subjects, connected color planes and environmental strokes that build forms. A photo with outlines, a stock animation face or a global paint-texture finish can still miss the target. Use the available built-in image generator. Inspect any images before attaching them.
+Use the built-in image generator to make a new ink cartoon. Read [drawing rules and anchor index](references/drawing-rules.md). Use the sections linked below when their situations occur. Neither a gallery nor a previously generated picture is required.
 
-Read [drawing rules and full anchors](references/drawing-rules.md) and [character/environment construction](references/character-environment.md). Choose the relevant [workflow recipe](references/workflows.md). For an unfamiliar object read [transfer grammar](references/visual-grammar.md); for substantial sky or a visible sun/moon read [sky and light](references/sky-and-light.md). [Calibration](references/evidence.md) distinguishes original observations, human preferences and tested limits. Development galleries and generated guides are not runtime dependencies.
+## Plan the picture before its marks
+
+1. **Protect the request.** Record aspect, viewpoint, scale, visible extent, mood, counts, contacts and occlusions. For a photo identify this individual's age cues, head and hair relationships, expression, clothes and gesture. Never assume a sample depicts the user. In a background change keep companions, used supports, held objects and important foreground props. Plan where the new forms fit.
+2. **Describe the moment in one sentence.** Decide what should read first when small, and how a larger shape makes it visible. A figure might brace against a wind that bends the orchard, turn against a crowd of backs, or appear in a light gap within a dark room. Choose a relationship suggested by this request. A quiet portrait can rely on the tilt between a head and a hand. Preserve the user's staging and never add a story prop just to create contrast.
+3. **Set the scale of detail.** Choose unequal masses, overlaps and one or more places for rich marks. Decide where they gather, turn and stop. Repetition can carry the picture when direction, spacing or value changes around the action. For a new palette, preserve the relationships between dark bases, larger middle values and selective bright accents. Keep the strongest contrast where the request needs it.
 
 ## Reference inputs
 
-Use the user's visual references when available. For image-led matching, inspect the relevant originals via [artwork sources](references/artwork-sources.md) or use copies supplied by the user. Attach images only when the host makes them available to the generator. A URL or an uninspected image is not an attachment.
+Use user-supplied references or accessible copies identified by the [artwork sources](references/artwork-sources.md). A URL alone does not condition the generator.
 
-If the user requests comparison to a particular inaccessible drawing, ask for the relevant image. For a general style request without accessible style images, use the text fallback below.
+Inspect actual full images before attaching them. Choose a primary example for a comparable visual relationship at the needed scale. Add an example for a missing operation, such as a close hand or rolling water. Name the exact region each supplies. REF-0012's ordinary passengers and the painted face on their screen differ. Transfer organization and line behavior while designing new identities, objects and arrangements. Use crops only to inspect details. State roles explicitly without assuming numeric weights or attaching the entire collection.
 
-## Establish content, contacts and framing
+If no style pictures can be attached, retain any content photo or edit target and disclose text-only style guidance. Omit IDs from the prompt. Describe the intended contour, connected shadow shape and material-specific runs of smooth opaque color. Keep that drawing description even when the composition is strong. Ask for an inaccessible original if a particular comparison requires it.
 
-For a photo, identify the individual's head/hair relationships, features, expression, occlusions, costume and action. Do not assume a supplied sample depicts the user. Keep meaningful patterns, important counts, supports, touching hands and overlaps. For unnamed objects, record silhouette, openings, scale and visible contacts before inferring their class. For text, keep specified entities, interactions and mood, composing unstated details.
+## Draw at two scales
 
-Background replacement preserves the subject-contact group—used seat/support, held objects, companions and essential foreground props—while redesigning the surrounding setting for this moment. Name the new major forms and placements positively. If an earlier candidate acquired extra props, derive an explicit inventory from the source and inspect additions, complete handles/openings and actual supports. Creative setting additions remain available when requested.
+- **People.** Let a few linked, unequal turns carry the silhouette, expression and action. Moderate near-black ink, selective emphasis at overlaps, lighter inside. Connect skin and garment planes with bounded shadows. Group hair by part and sweep, allowing individual locks. Preserve patterns, age and expression. Avoid stock faces, copied noses, traced portrait planes, shiny strands and uniform heavy borders.
+- **Eyes.** Choose lid coverage, exposed white, pupil and gaze together. Keep requested whites on visible focal eyes. Clear frames and lids are separate. Respect tint, fringe and masks. Use dots or closed curves only when expression and scale support them. Do not erase visible animal pupils. Distinguish focal people from distant or hidden faces. See [character and material details](references/character-environment.md) for tricky features, patterns and repairs.
+- **Setting.** Layer directional strokes on connected bases. Turn foliage around forks, ground along slopes, water into local reflection fragments or rolling bands. Vary them through depth. Keep structural edges and broad bands along wood, calm planes on plaster. Preserve rich groups beside quiet subjects. Shared light, overlap and perspective integrate them. Keep stroke interiors smooth even in dense areas. Avoid global grain, impasto or watercolor wash. For substantial sky, clouds or discs choose a [sky mode](references/sky-and-light.md).
+- **Boundaries.** Check where ink stops, a color edge takes over, or a form continues behind another. For flowers, divided windows or partial overlaps see [intersection checks](references/character-environment.md#overlaps-and-divided-views). For unfamiliar objects, mixed surfaces and flexible lines use [transfer grammar](references/visual-grammar.md). For an animal check species silhouette, joints, supports and grouped coat or feather planes. See [animal guide](references/workflows.md#conditional-focal-animal-guide) if rendering persists.
 
-For a rope, leash, cable or other flexible connector, trace both endpoints and the path through each hand or occlusion. For a confusing path, describe its ordered exposed segments and interruptions by grips/supports before local twists or texture. Two convincing grips do not prove a single continuous line. Distinguish a documented free tail from a generated duplicate or fork.
+## Choose the route
 
-A new setting/viewpoint requested from a photo still uses that photo as content; a previous full illustration is an edit target when the user asks to revise it. Record that distinction. A drawn guide can carry source content but does not establish exact identity. Record aspect ratio, subject scale and required visible extent independently of the guide crop; specify head/hand/body regions when scale drifts. Cropped contacts are unverified. Newly revealed anatomy or scenery is inference.
+- **Text.** Start with one complete drawing. Compose only what the request leaves open.
+- **Photo.** A new setting or camera angle still starts from the source. Try direct translation for an untested or successful case. If that source repeatedly brings back portrait anatomy or controls the room, use a [drawn subject and contacts](references/workflows.md#conditional-photo-guide) early. Check the guide against the photo before integration. A neutral background alone proves nothing. Retain source comparison even when leaving out the raw photo for a redraw.
+- **Edit.** Use the requested illustration as the target. Name the protected drawing, failing region and replacement. A good pose can survive a poor finish. Protect the grips and overlaps while allowing the faulty contours or planes to change. Recheck the whole frame.
+- **Strong fisheye or reframing.** Use the [viewpoint checks](references/workflows.md#revision-viewpoint-and-stopping). Coordinate near/far subject scale with upper, upright and support bends. Check the full requested extent independently. Newly revealed shapes are inferred.
 
-## Design the subject
+Adapt this prompt to the scene. Drop irrelevant clauses.
 
-Choose a few identity-bearing shape relationships and translate them into individually designed curves/planes. Stronger abstraction needs deliberate proportion/feature choices; fewer details on unchanged portrait anatomy are insufficient. Preserve this individual's expression and age cues instead of a recurring painter, cute/young replacement or heroic face. Give multiple people contrasting head/feature relationships. In crowds distinguish focal, smaller, back-facing and occluded figures; check required counts including silhouettes inside openings, without drawing features through hidden heads.
-
-Use moderate natural near-black contours, linked unequal silhouette/feature turns, selective contact emphasis, grouped hair/fur and connected skin/garment planes with bounded shadows. Smooth confident strokes are valid. Neither random jitter, uniformly heavy borders nor globally thin realistic strands establish hand drawing. Keep meaningful garment/headwear patterns as graphic groups on their planes.
-
-Choose eye opening, lid coverage and pupil placement together from source expression/occlusion/scale. Open focal eyes can retain unequal exposed whites; dot eyes and closed curves are legitimate when appropriate. Simplifying a visible iris or its reflections must not accidentally erase the pupil and gaze, including in an animal's colored eyes. Do not invent eye detail beneath dark lenses/masks/fringe or confuse downward gaze with closed eyes. Clear frames and lids are separate constructions; smaller full white disks do not solve missing lid coverage. For tinted glasses record frame, tint and observed visibility. See [feature, hair and contour decisions](references/character-environment.md).
-
-Protect user-liked character drawing during environment changes. Both quiet grouped hair and more articulated swept locks can work. Preserve expression and eye visibility when simplifying. Source likeness, eye fidelity and counts are separate. For animals inspect species silhouette, joints/action, facial abstraction and grouped body/fur planes together; a correct silhouette or smaller eyes alone is insufficient. Focal-crow evidence does not establish mammal rendering.
-
-## Build each material at its own scale
-
-Assign only the regional operations needed for this scene:
-
-- Subjects: silhouette/feature contours and connected base/shadow planes.
-- Plants/earth: connected crown/clump/landform bases with richer directional groups varying through branches, volume, overlap and distance. A good canopy does not prove foreground leaves or distant shrubs are right. Choose plant-compatible mark shapes; cypress curls are not universal leaf anatomy.
-- Water: first distinguish a quiet contained volume, flat local fragments or rolling open-surface bands; only then choose local marks. Group flow/shadows/reflected color around the scene's forms. Correct reflections alone do not fix an evenly stamped field.
-- Wood/built objects: structural edges/planes first; broad surface-aligned bands and selective wear/material marks. Inspect continuity and edges as well as direction; wide chipped bands can still resemble grain rendering.
-- Sky: select quiet planes, broken bands or connected cloud/flow masses separately from water/ground. Full coverage can remain calm through low contrast; open planes are also valid. Use the matching sky mode.
-
-Rich smooth rounded marks are supported. Preserve layered environmental density while judging form, direction and variation; do not clean every background into sparse symbols. The distinction follows surface and role: a foreground plant stays richly marked, a far person remains cartoon. Keep designed clothing patterns separate from material texture. For mixed smooth/transparent materials and masked or crowded faces, inspect the region-specific edges, planes and visible openings; see [conditional material/feature checks](references/character-environment.md). Shared viewpoint, contacts/overlap and bounded lighting integrate the systems without a cutout halo or a global bristle/canvas/impasto finish.
-
-When two regions meet, name which edge continues, which stops and what separates the colors. Check the intersection itself: a rimless flower may acquire a black border only where it crosses a box, or a branch may restart at the wrong height beyond a window post. See [overlaps and divided views](references/character-environment.md#overlaps-and-divided-views).
-
-## Assign reference operations
-
-When originals are available, inspect the selected full images before attachment. Choose a primary whole-drawing anchor for this scene's hardest contour/material organization, adding originals only for missing operations. Usually a character/interaction original and an environment original suffice; a suitable drawn guide may need only one environment anchor. These are options, not tool weights or a fixed attachment count. Save actual order and regional roles.
-
-Specify the exact region: ordinary people and a portrait depicted on a tablet/canvas can differ inside one original. Transfer its contour/plane/grouping operations, leaving donor identities, props, silhouette signatures and arrangement behind. A cypress original can supply internal crown groups without supplying a cypress skyline. Crops aid inspection; full originals supply hierarchy. Attach only role-matched images and choose a coherent sky mode.
-
-Positively design replacement masses instead of relying only on exclusions. Inspect contamination even when excluded. If material construction repeatedly fails, change a meaningful anchor/conditioning/layout decision. For a different palette map connected dark bases, larger middle-value groups and smaller light accents rather than copying hues. Use only relevant prompt detail:
-
-> New ink-contour and opaque-color comic illustration. [Original] supplies [named regional construction]; [photo/guide] supplies [content/contact]. Subject: [individual shape/feature decisions], connected planes, moderate selective contours. Setting: [unequal near/middle/far masses], [material group directions], [sky mode]. Keep [counts/contacts/framing/view]. Transfer operations without donor story/identity. [Scene-specific exclusions], no global painted or photographic finish.
-
-**Text fallback.** If no style images can be attached, keep any content photo and say that style guidance was text-only. Replace reference names in the prompt with visible decisions. For a focal person, pair a gesture that reshapes the face with an independent description of the richest material. For example, a listening cheek presses upward under one lid while outside a dark fork disappears beneath overlapping short strokes that turn in groups. Keep age cues and a bounded shadow. Counting facial strokes or reducing a whole crown to a few fans can produce an icon. Adapt the example to the actual scene.
-
-## Choose the lightest useful route
-
-- **Text:** one complete scene with selected originals when available. A focal-animal guide is a conditional option after failed appropriate construction, not a requirement.
-- **Photo:** direct complete translation remains available for untested or successful sources. For a source/task repeatedly restoring portrait hair/features or controlling the setting, use a suitable drawn subject/contact group early. Establish one when needed and inspect the actual drawing and contacts against the photo; a neutral backdrop, flat shading or stage completion alone does not qualify it. A diagnosed structural redraw may use the source-derived drawing plus a role-matched original without the raw photo. Preserve suitable expression; inspect protected regions again. Generate the complete scene from a usable guide without automatically reattaching the raw photo.
-- **Revision:** define protected content/drawing, failing region and replacement operation. Inspect the entire result after the bounded edit. Reuse suitable source-derived guides when identity/action fit; existence or relative preference is not blanket approval. An edit is a new drawing, not an exact composite.
-
-Use [workflow recipes](references/workflows.md) for conditional head reconstruction, framing changes and viewpoint repair. Do not impose empty-background/character/integration passes, overlays or a ritual polishing chain. After repeated failure, change meaningful conditioning or report the limitation. Semantic-only source descriptions are diagnostic when identity disappears, not validated photo translation.
+> [Format and moment]. [What stays from each input]. [Which large shapes or directions make the action legible]. [Individual contour, eyes, connected planes]. [Where richer marks turn or break and where color stays quiet]. [Contacts, crop and specific exclusions].
 
 ## Inspect and deliver
 
-Save exact prompt, attachment roles/order and output in the user's project. For photo/guide routes retain a source comparison. Judge separately:
+- **Thumbnail.** Can you locate the intended action and see which large shape supports it? Check unwanted donor layout or props.
+- **Detail.** Compare face, hair, hands and each active material at the appropriate scale. A stronger silhouette can still lose age, eye visibility or the smooth graphic stroke language.
+- **Source.** Compare the original request or photo directly. Recheck object count, hands, openings, supports, framing and occlusion. For an essential grip, trace the hand back to the correct person and side. A hidden joint or cropped contact is unverified. For optional `inspect_fancy_pair`, follow its [current-schema procedure](references/workflows.md#optional-content-and-regional-style-inspection).
 
-1. Content/framing: identity cues, expression, action, counts, required visible extent and actual contacts/occlusion.
-2. Subject: individualized shape/feature construction and connected planes, not outlined portrait anatomy or a generic replacement.
-3. Materials: large forms at thumbnail scale; belonging of direction/grouping/scale at detail scale. Check each visible depth and patterned surfaces separately.
-4. Whole scene: shared space, unequal near/middle/far masses and detail/contrast, overlaps, intentional calm/activity, palette/light, no donor story or halo.
+If a check fails, change the relevant decision using [workflow recipes](references/workflows.md). Avoid fixed polishing passes. If the same failure persists, change conditioning or keep the stronger result and state the limitation. Reject a simplification that makes the outline uniformly heavy or loses age, expression or grip. Protect user-liked drawing throughout. See [calibration](references/evidence.md) for evidence limits.
 
-If `inspect_fancy_pair` is available or requested, use the [optional inspection recipe](references/workflows.md): choose content-pair or regional-style mode from its current schema, and keep per-region model results separate from visual and human acceptance.
-
-For strong fisheye, plan camera height/tilt, optical-center region, subject/held-object near-to-far scale and coordinated upper, upright/opening and floor/support bends. Inspect all families: a huge hand/bowed counter in a mostly straight room fails. Re-layout with unequal masses rather than a symmetric tunnel or one enlarged limb; a dark circular border is not proof. Geometry, face and every material pass separately; this is a drawing plan, not calibrated lens simulation.
-
-Retain moderate contour weight and quiet subjects against richly grouped surroundings within the [calibration limits](references/evidence.md). A pleasing region or relative preference does not approve the whole skill. For development compare a retained baseline and test changed decisions on another scene, recording conditioning/sampling differences. Unseeded examples establish no success rate. For ordinary use show the strongest complete candidate and identify material mismatches concisely.
+Show the strongest complete candidate. Where project storage is available, save output, prompt, ordered attachment roles and source comparison. In development distinguish first attempts from guide integrations and repairs, and test on another input. Record losses alongside improvements.

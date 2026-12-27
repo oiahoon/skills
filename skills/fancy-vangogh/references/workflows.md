@@ -28,7 +28,7 @@ Inspect for photographic arrangement/modeling, a generic replacement face, unreq
 
 A new background/viewpoint requested from a photo still uses that original as content. A previous full illustration is an edit target when the user asks to revise it. Keep that distinction in saved attachment roles.
 
-## Conditional photo guide → complete scene
+## Conditional photo guide
 
 Use when direct/photo conditioning overcontrols subject or environment rendering, or when a suitable drawn subject already exists. It is not a required pipeline.
 

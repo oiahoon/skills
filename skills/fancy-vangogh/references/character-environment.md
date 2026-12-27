@@ -124,14 +124,6 @@ When a new face retains a generic young animation template, compare the actual l
 
 For crowns, compare solid mark interiors, local stroke runs and depth levels as well as density. A broad green near-crown can improve while the distant crown remains leaf confetti. Describe that far crown's connected silhouette and larger muted patches before its smaller grouped runs: distance changes contrast and separately legible detail, not just mark size, and does not require blur. Preserve rich coverage where the scene needs it. A curved-group donor can also turn broad-leaved crowns into repeated nested crescents or tidy identical lobes. Check variation between volumes and preserve the requested tree geometry rather than transferring a cypress mark silhouette everywhere. Neither larger capsules nor more curved marks alone establish form.
 
-## Compact prompt partition
-
-After the scene and reference roles, describe only the regions needed:
-
-> People: [individual silhouette/gesture], naturally drawn moderate near-black contours, sparse expressive face/hand marks, connected skin and garment color planes with bounded shadows; [specific local hair/fabric detail if needed]. Environment: [major masses and structures], [material-specific stroke families and their direction/grouping], [calm regions]. Integration: shared viewpoint, readable contact/overlap and limited shared lighting. Transfer those drawing operations, with the reference content excluded.
-
-Do not append every row of this document to the prompt. In a dry room, choose long wood marks and quiet wall planes rather than inserting water/sky rules. For a landscape, specify how the canopy or water is built before adding small details. Avoid vague requests to make the entire image equally painterly or textured.
-
 ## Separate acceptance checks
 
 1. **Character:** at face/hand scale, do contours and broad planes carry the expression/action before texture? Is likeness carried by individual shapes rather than photographic eyelids, skin shading and tiny hair strands? Are local line-weight excesses corrected without making every line thin?
