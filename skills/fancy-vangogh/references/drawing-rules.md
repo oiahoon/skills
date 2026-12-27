@@ -35,6 +35,16 @@ Choose a relationship the new scene actually needs. These readings use the exist
 
 A useful comparison leaves the depicted objects behind. A crowd and a row of seats can both use repetition, yet they need different silhouettes. If the composition reads but the lines turn into uniform borders or the colors acquire paper grain, keep the placement and repair the drawing separately.
 
+### A concrete check before the first draw
+
+Read the brief once without style words. What visible difference distinguishes this instant from the next one? A relaxed hand can overlap a handle without wrapping around it. An eyelid lowered toward the work may still show part of the pupil. Preserve what the source actually shows, including uncertainty. If the photo already separates the gesture well, reuse its crop, overlap order and negative shapes. Say “a strip of wall above the whole hat, bow cut at the lower edge” when that distinction matters. A generic close-up can lose the hat. If the brief changes the view, choose new edges around the protected content.
+
+For requested movement, look for a second clue beyond the endpoint. For instance, blade angle and the trace trailing the skate can support backward movement. Two joined hands alone only show contact. Never add a trail to a photo that does not warrant it.
+
+When an edge competes, change the least important thing. Lower the contrast of a shelf behind a thin tool or continue one dark value through several differently marked surfaces behind a light object. Keep the visible segments on either side of an occluding hand aligned. Do not add a spotlight or a blank outline around every subject. Retain a low-contrast clue to the setting when dimming a competing light. The dense water behind the moving figure in REF-0053 can stay active.
+
+Trace one route from foreground to distance or across materials. Identify what continues (a slope, shadow or light) and what changes (length, direction, contrast or spacing of strokes). In REF-0044 the near field, crown and distant land have different rhythms. Within one surface, tie a change to a cause. Scuffs can bunch at a crossing and vanish on untouched sand. Carry a bank and its water marks through cast shade, shifting their values and stepping the shadow at a change of height. Look for repeated spacing, identical pointed tips and decorative outlines even if the big shapes work.
+
 ## Reference selection
 
 Match the chosen ID using the artwork source index. Inspect the actual image before assigning a visual operation.

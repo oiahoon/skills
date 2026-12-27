@@ -9,9 +9,10 @@ Use the built-in image generator to make a new ink cartoon. Read [drawing rules 
 
 ## Plan the picture before its marks
 
-1. **Protect the request.** Record aspect, viewpoint, scale, visible extent, mood, counts, contacts and occlusions. For a photo identify this individual's age cues, head and hair relationships, expression, clothes and gesture. Never assume a sample depicts the user. In a background change keep companions, used supports, held objects and important foreground props. Plan where the new forms fit.
+1. **Protect the request.** Record aspect, viewpoint, scale, visible extent, mood, counts, contacts and occlusions. When preserving a crop, name what stays wholly inside the frame and what each important edge cuts through. For a photo identify this individual's age cues, head and hair relationships, expression, clothes and gesture. Never assume a sample depicts the user. In a background change keep companions, used supports, held objects and important foreground props. Plan where the new forms fit.
 2. **Describe the moment in one sentence.** Decide what should read first when small, and how a larger shape makes it visible. A figure might brace against a wind that bends the orchard, turn against a crowd of backs, or appear in a light gap within a dark room. Choose a relationship suggested by this request. A quiet portrait can rely on the tilt between a head and a hand. Preserve the user's staging and never add a story prop just to create contrast.
 3. **Set the scale of detail.** Choose unequal masses, overlaps and one or more places for rich marks. Decide where they gather, turn and stop. Repetition can carry the picture when direction, spacing or value changes around the action. For a new palette, preserve the relationships between dark bases, larger middle values and selective bright accents. Keep the strongest contrast where the request needs it.
+4. **Check the action against its background.** Name the small visible clue that makes the moment specific and what lies directly behind it. If they would merge, adjust the competing edge or value locally. Keep a good source arrangement. Do not move a grip, reveal a hidden tool or clear a halo just to separate shapes. For a large setting, specify where strokes gather or die away within a surface and how they change across it.
 
 ## Reference inputs
 
@@ -37,13 +38,13 @@ If no style pictures can be attached, retain any content photo or edit target an
 
 Adapt this prompt to the scene. Drop irrelevant clauses.
 
-> [Format and moment]. [What stays from each input]. [Which large shapes or directions make the action legible]. [Individual contour, eyes, connected planes]. [Where richer marks turn or break and where color stays quiet]. [Contacts, crop and specific exclusions].
+> [Format and moment]. [What stays from each input]. [Which shapes support the action, and any crucial overlap or gap]. [Individual contour, eyes, connected planes]. [Where richer marks turn or break and where color stays quiet]. [Contacts, crop and specific exclusions].
 
 ## Inspect and deliver
 
 - **Thumbnail.** Can you locate the intended action and see which large shape supports it? Check unwanted donor layout or props.
 - **Detail.** Compare face, hair, hands and each active material at the appropriate scale. A stronger silhouette can still lose age, eye visibility or the smooth graphic stroke language.
-- **Source.** Compare the original request or photo directly. Recheck object count, hands, openings, supports, framing and occlusion. For an essential grip, trace the hand back to the correct person and side. A hidden joint or cropped contact is unverified. For optional `inspect_fancy_pair`, follow its [current-schema procedure](references/workflows.md#optional-content-and-regional-style-inspection).
+- **Source.** Compare the original request or photo directly. Recheck object count, hands, openings, supports, framing and occlusion. For an essential grip, trace the hand back to the correct person and side. A hidden joint or cropped contact is unverified. Check evidence of motion separately from the final pose. For optional `inspect_fancy_pair`, follow its [current-schema procedure](references/workflows.md#optional-content-and-regional-style-inspection).
 
 If a check fails, change the relevant decision using [workflow recipes](references/workflows.md). Avoid fixed polishing passes. If the same failure persists, change conditioning or keep the stronger result and state the limitation. Reject a simplification that makes the outline uniformly heavy or loses age, expression or grip. Protect user-liked drawing throughout. See [calibration](references/evidence.md) for evidence limits.
 

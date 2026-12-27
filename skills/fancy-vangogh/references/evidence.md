@@ -18,3 +18,7 @@ A repaired cat guide kept visible pupils across two settings but enlarged the op
 ## First attempts and repairs
 
 In unseeded comparisons, wind linking figure and orchard made the action clearer but the face looked younger. Facing against a repeated crowd helped a small figure stand out, while the surface drifted into watercolor. A photo redraw simplified hair and sleeves but thickened the entire silhouette and lost age cues. A second photo retained its phone gesture against a lit tram window. In a theater, an interior reference improved the floor while adding a competing stage light. Compare content, character, material and whole-picture hierarchy separately. An edit cannot count as a successful first attempt.
+
+## New inputs and repeatability
+
+Four paired first draws varied one composition sentence. A darker field isolated a glass bubble but lost workshop clues. A simpler mirror obscured part of the haircut tool. An open reaching hand and a small postbox remained legible in both versions. Use local contrast changes selectively. On six further scenes, two distinct grips read on ice while the direction of travel remained uncertain. A violinist kept his gaze but lost the top of his hat. Exact prompt repeats for a market photo and a written terrace scene preserved broad arrangements while also repeating stiff fingers or evenly spaced strokes. These are unseeded observations. For a stability check, log the first output separately, lock the prompt and ordered inputs for any repeat, and report both recurring strengths and recurring losses.
