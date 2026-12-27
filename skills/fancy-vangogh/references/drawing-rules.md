@@ -45,6 +45,12 @@ When an edge competes, change the least important thing. Lower the contrast of a
 
 Trace one route from foreground to distance or across materials. Identify what continues (a slope, shadow or light) and what changes (length, direction, contrast or spacing of strokes). In REF-0044 the near field, crown and distant land have different rhythms. Within one surface, tie a change to a cause. Scuffs can bunch at a crossing and vanish on untouched sand. Carry a bank and its water marks through cast shade, shifting their values and stepping the shadow at a change of height. Look for repeated spacing, identical pointed tips and decorative outlines even if the big shapes work.
 
+### Compare a line and a group of marks
+
+- **Line.** Look at the same body part at similar size. In REF-0036 compare the light crook inside the ear and the tips of folds with the dark underside of the supporting arm. In REF-0042 follow the fine upper arm to the firmer lower edge. Preserve a living, uneven turn by changing pressure along a specific contour. Leave the expression legible. If the mouth vanishes, restore that small turn before making any other line darker. Avoid simulating touch with paper fibers or a second scratchy outline.
+- **Marks.** In REF-0042 short straight dabs on the wall turn into separate arcs on water and long rising strokes on the bank. Even inside the water, groups take different paths. Describe an interruption and how the next group resumes. A row can be right locally. Repeating the same spacing across the entire plane flattens it.
+- **Boundary.** A cluster may need to pass behind a hand or a bag. Let its direction continue beyond the obstruction, keeping cloth folds and skin quiet. Look along the edge for a copied leaf pattern or a new dark rim. Keep any true garment pattern.
+
 ## Reference selection
 
 Match the chosen ID using the artwork source index. Inspect the actual image before assigning a visual operation.
@@ -64,5 +70,7 @@ Match the chosen ID using the artwork source index. Inspect the actual image bef
 | REF-0043 | [artworks/ref-0043.jpg](https://mymodernmet.com/van-gogh-comic-alireza-karimi-moghaddam/) | Street masonry, legible structural edges and a large pale wall with sparse bounded marks | Church, doorway, child and painted tree motif |
 | REF-0052 | [artworks/ref-0052.jpeg](https://mymodernmet.com/van-gogh-illustrations-alireza-karimi-moghaddam/) | Rain direction, dark tree masses and localized warm reflected light in a night street | Bicyclist, painting, lamps and exact street scene |
 | MMM-05-01 | [artworks/mmm-05-01.jpg](https://mymodernmet.com/alireza-karimi-moghaddam-van-gogh-comic/) | Focal birds: outlined silhouettes, grouped feather fans, quiet body planes and fewer marks on distant birds | Crow species/number/flight pose, painter, wheat, hat, white sky and exact composition |
+| REF-0036 | [artworks/ref-0036.jpg](https://mymodernmet.com/van-gogh-comic-alireza-karimi-moghaddam/) | Fine lid and ear hooks, a short pinch under the supporting arm, thin folds inside a heavier cuff and shirt hem, blossoms joined by color | Pipe, sleeping painter, branch bed, exact flowers |
+| REF-0042 | [artworks/ref-0042.jpg](https://mymodernmet.com/van-gogh-comic-alireza-karimi-moghaddam/) | Light shoulder line and firm underside of an arm, curved water runs breaking into short reflected colors beside upright reeds | Diver, shorts, bridge, hat and exact ripple pattern |
 
-Use another relevant original when available. These thirteen core anchors are a working set, not a claim to cover the entire artist's range. Six additional full originals and conditional sky guidance are catalogued in [sky and light-source construction](sky-and-light.md). Do not pick water merely because a generated water test looked good when the new scene is dry.
+Use another relevant original when available. These fifteen core anchors are a working set, not a claim to cover the entire artist's range. Six additional full originals and conditional sky guidance are catalogued in [sky and light-source construction](sky-and-light.md). Do not pick water merely because a generated water test looked good when the new scene is dry.

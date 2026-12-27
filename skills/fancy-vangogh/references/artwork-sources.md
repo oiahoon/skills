@@ -23,3 +23,5 @@ Original illustrations by Alireza Karimi Moghaddam. The links below identify the
 | REF-0043 | [Article](https://mymodernmet.com/van-gogh-comic-alireza-karimi-moghaddam/) | [Artwork](https://mymodernmet.com/wp/wp-content/uploads/2020/02/van-gogh-comic-alireza-karimi-moghaddam-4.jpg) |
 | REF-0052 | [Article](https://mymodernmet.com/van-gogh-illustrations-alireza-karimi-moghaddam/) | [Artwork](https://mymodernmet.com/wp/wp-content/uploads/2021/05/van-gogh-illustrations-alireza-karimi-moghaddam-3.jpeg) |
 | MMM-05-01 | [Article](https://mymodernmet.com/alireza-karimi-moghaddam-van-gogh-comic/) | [Artwork](https://mymodernmet.com/wp/wp-content/uploads/2023/06/vincent-van-gogh-comic-13.jpg) |
+| REF-0036 | [Article](https://mymodernmet.com/van-gogh-comic-alireza-karimi-moghaddam/) | [Artwork](https://mymodernmet.com/wp/wp-content/uploads/2020/02/van-gogh-comic-alireza-karimi-moghaddam-14.jpg) |
+| REF-0042 | [Article](https://mymodernmet.com/van-gogh-comic-alireza-karimi-moghaddam/) | [Artwork](https://mymodernmet.com/wp/wp-content/uploads/2020/02/van-gogh-comic-alireza-karimi-moghaddam-22.jpg) |

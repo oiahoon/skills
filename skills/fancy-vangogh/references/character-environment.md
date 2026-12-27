@@ -36,6 +36,12 @@ If repeated bounded edits keep the same petal rims, portrait head and leaf-speck
 - **A view through several panes.** Plan one exterior before placing the opaque posts. Mark where a main fork exits and reappears, continuing width, slope and depth. Let nearby strokes overlap the fork in uneven runs like MMM-01-07. Farther away, preserve a few unequal crown heights and spaces between trunks before shrinking the marks. A repeated diagonal hatch can join up perfectly and still lose the trees.
 - **Visible eyes.** Compare the opening and its contents separately at final subject size. Restoring a missing dark pupil can enlarge the entire eye and change the expression. Describe the original lid arc, the visible colored area beside the pupil and the direction of gaze together. Use the source for shape and visibility, including partial or complete occlusion.
 
+## When a drawing looks mechanical
+
+- **A lively cuff but a rigid limb.** Follow the outside of the arm or leg past the joint. Compare the longer light stretch and short dark turn in REF-0042. Keep the bend and the contact fixed. Ease the line along the exposed length, let it catch where one form crosses another, and release it before the next bend. Check the outer silhouette with the inner folds covered.
+- **Curved rows that still look stamped.** Compare neighboring groups on the same surface. In MMM-01-07 a few bright strokes touch or cross one another while others drift clear of the branch. Crowd a few marks together, let a smaller group start at a different distance, and keep the underlying mass connected. A broken patch of paint on a wall can end in the wall color without a drawn rim.
+- **The same motif on two materials.** Trace across a boundary such as foliage beside patterned cloth. Assign the changing stroke groups to the canopy and let the check follow the fabric fold. Preserve the cast shadow or overlap that connects them.
+
 ## Connect the systems without flattening their difference
 
 Use one viewpoint, contact/occlusion, local color relationships and a coherent shadow direction to join subject and setting. Let a foliage shadow on a shirt remain a few bounded color shapes; let reflected light on a face remain a limited color plane. The connection does not require copying the background's mark field into the person. Preserve clear silhouettes without a cut-out halo; a subject's shadow/contact and nearby overlaps should place it inside the scene.
