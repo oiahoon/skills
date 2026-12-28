@@ -32,3 +32,9 @@ Six unseeded pairs tested one extra sentence per scene. A lighter wrist could co
 In six unseeded pairs, describing opposite edges separately slightly helped a raised racquet arm. A dancer's extended knee changed shape with little change in the sampled ink widths. On a hillside, specifying two directions split the grass into regular bands. A turn in the current and an opening between branches gave more useful variations, sometimes in the wrong place.
 
 Of four further first drawings, a trombonist's forearm showed a stronger contrast in line weight near the elbow than near the wrist, but the grip looked loose. A stilt walker's legs remained uniform. Separate edits softened sawtooth terrace edges and replaced paired leaf symbols without losing the figures. Repetition persisted elsewhere and a field boundary shortened. Another edit restored the missing return tube and the grip while retaining the arm contrast. A request to lighten the shin also thinned the opposite edge. These edits do not establish first-draw reliability.
+
+## Variation across a whole surface or limb
+
+In four one-sentence comparisons, added folds and shading could suggest line variation even where the sampled outer ink stayed fairly even. A separate redraw of a bowler produced a sustained taper along the throwing arm but rounded off the elbow. A stream edit broke up the central reflections while narrowing a second spill.
+
+Four new scenes were each drawn twice with the same inputs. The farmer's grip and the laundry peg remained legible. The field and ridge still produced rows in both drawings. Kelp shared a shadow, but highlights repeated in the shallows. In two extra grass edits the ridge gained overlapping tufts and a bare patch, while the farm acquired an unintended strip of earth. The grass repair note was added afterward. These observations concern selected regions, with no controlled seed or human preference test.
